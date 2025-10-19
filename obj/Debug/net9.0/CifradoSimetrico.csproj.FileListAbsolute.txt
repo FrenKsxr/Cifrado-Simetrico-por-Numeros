@@ -1,0 +1,14 @@
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\bin\Debug\net9.0\CifradoSimetrico.exe
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\bin\Debug\net9.0\CifradoSimetrico.deps.json
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\bin\Debug\net9.0\CifradoSimetrico.runtimeconfig.json
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\bin\Debug\net9.0\CifradoSimetrico.dll
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\bin\Debug\net9.0\CifradoSimetrico.pdb
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\obj\Debug\net9.0\CifradoSimetrico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\obj\Debug\net9.0\CifradoSimetrico.AssemblyInfoInputs.cache
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\obj\Debug\net9.0\CifradoSimetrico.AssemblyInfo.cs
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\obj\Debug\net9.0\CifradoSimetrico.csproj.CoreCompileInputs.cache
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\obj\Debug\net9.0\CifradoSimetrico.dll
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\obj\Debug\net9.0\refint\CifradoSimetrico.dll
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\obj\Debug\net9.0\CifradoSimetrico.pdb
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\obj\Debug\net9.0\CifradoSimetrico.genruntimeconfig.cache
+C:\Users\Frenyer Segura\Downloads\CifradoSimetrico\obj\Debug\net9.0\ref\CifradoSimetrico.dll
